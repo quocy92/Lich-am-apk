@@ -1,0 +1,38 @@
+:root {
+  --bg:#f5f7fc; --surf:#ffffff; --surf2:#edf1fa; --line:#e5eaf4;
+  --tx:#172033; --tx2:#66728a; --tx3:#929db1; --tile:#263d79;
+  --acc:#405bb4; --priC:#e5ebff; --onPriC:#263d82;
+  --peach:#fff0df; --onPeach:#78451c; --mint:#e0f4ed; --onMint:#164f3e;
+  --navsel:#dce5ff; --onNavsel:#263d82; --red:#c34343;
+}
+html.dark-pre, body.dark {
+  --bg:#0c1220; --surf:#151e30; --surf2:#1c2940; --line:#28354c;
+  --tx:#edf2ff; --tx2:#aab6cd; --tx3:#7786a3; --tile:#263e78;
+  --acc:#a9bcff; --priC:#26375d; --onPriC:#dce5ff;
+  --peach:#453324; --onPeach:#ffdfbd; --mint:#1b3a34; --onMint:#c8f1df;
+  --navsel:#293d69; --onNavsel:#eef2ff; --red:#ff928c;
+}
+html,body { font-family: Inter, "Segoe UI", Roboto, sans-serif; letter-spacing:-.01em; }
+body { background:var(--bg); }
+main { max-width:620px; padding:18px 16px calc(112px + env(safe-area-inset-bottom)); }
+.head .b { font-size:28px; letter-spacing:-.8px; font-weight:800; }
+.head .s { font-weight:600; letter-spacing:.02em; }
+.card { border:1px solid var(--line); border-radius:24px; box-shadow:0 8px 26px rgba(24,42,80,.045); }
+.tile { height:154px; border-radius:26px; box-shadow:0 10px 26px rgba(28,48,99,.12); }
+.tile.t1 { background:linear-gradient(145deg,#253b78,#526ec2); }
+.tile.t2 { background:linear-gradient(145deg,#fff0df,#f7d7b6); }
+.wx { border-radius:26px; box-shadow:0 8px 24px rgba(25,80,62,.06); }
+.round,.navb { transition:transform .15s ease, filter .15s ease; }
+.round:active,.navb:active,button:active { transform:scale(.97); }
+nav.bottom { bottom:calc(10px + env(safe-area-inset-bottom)); background:color-mix(in srgb,var(--surf) 92%,transparent); border:1px solid var(--line); box-shadow:0 12px 34px rgba(18,30,58,.14); backdrop-filter:blur(18px); }
+nav.bottom button { font-size:11px; font-weight:600; }
+nav.bottom button span { width:58px; height:32px; }
+.selday { border-radius:24px; box-shadow:0 8px 24px rgba(90,54,20,.08); }
+.hero,.ehero { border-radius:26px; }
+input,button { accent-color:#536dfb; }
+.field input { border:1px solid var(--line); }
+#toast { border:1px solid rgba(255,255,255,.15); box-shadow:0 8px 24px rgba(0,0,0,.2); }
+@media (min-width:560px) {
+  body { background:var(--bg); }
+  main { padding-top:24px; }
+}
