@@ -1,7 +1,0 @@
-<resources>
-    <string name="app_name">Lịch Âm Việt Nam</string>
-    <string name="widget_2x1_name">Lịch Âm 2x1</string>
-    <string name="widget_2x2_name">Lịch Âm 2x2</string>
-    <string name="widget_4x2_name">Lịch Âm 4x2</string>
-    <string name="widget_4x4_name">Lịch Âm Tháng 4x4</string>
-</resources>
